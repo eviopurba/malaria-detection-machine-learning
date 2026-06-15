@@ -1,0 +1,10 @@
+ipykernel
+notebook
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+pillow
+joblib
